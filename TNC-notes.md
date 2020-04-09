@@ -8,7 +8,7 @@ Work in progress - I still need to review meeting minutes
 
 [TCN github repository](https://github.com/tdwg/tnc)
 
-[Charter](https://github.com/tdwg/tnc/blob/master/charter.md) - whether draft or approved, I don't know, but I assume not approved since there is an open issue to revise the charter
+[Charter](https://github.com/tdwg/tnc/blob/master/charter.md) - whether draft or approved, I don't know, but I assume not approved since there is an open [issue](https://github.com/tdwg/tnc/issues/12) to revise the charter
 
 Some current work seems to have to producing a document of some kind?  But I haven't yet found out what kind, and no task group has been convened AFAICT, as would be required by the TDWG process.  But of course only IGs can convene task groups, and maybe this isn't an IG yet because the charter isn't approved and/or annual reports haven't been filed ???
 
