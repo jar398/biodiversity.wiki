@@ -4,7 +4,7 @@ or terminology or ontology.  Not a proposed data vocabulary.
 
 **Scientific name**: A name formulated according to some consensus system of nomenclature (such as [the 4th edition of the ICZN code](https://www.iczn.org/the-code/the-international-code-of-zoological-nomenclature/the-code-online/)), or to a good faith attempt to follow some such system. It may have parts, a rank, an author, and/or a place and date of publication.  In the biodiversity context, by tradition, only names of groups of organisms or taxa (see below) are considered 'scientific names'. Example: 'Eutetrapha ocelota (Bates, 1873)' _TBD: see what the [Darwin Core spec](http://rs.tdwg.org/version/dwc/2015-03-27.htm) says about this term._
 
-**Source**: A textual source of information; most usefully we will be talking about a published article, monograph, book, or a publicly archived database. _sometimes 'resource', which term is better?_
+**Source**: A textual source of information; most usefully we will be talking about a published article, monograph, book, or publicly archived database. The important thing is that it can't change; e.g. if a database is involved, something is a source (in the present sense) only if it is a snapshot reflecting the state of the database at a particular time.  _sometimes 'resource', which term is better?_
 
 **Organism**: As used here, an individual biological organism or specimen, living or dead, past, present or future, whether captured or not, and whether observed or not. _TBD: compare with any current vocabularies that use this word?_
 
@@ -14,7 +14,12 @@ or terminology or ontology.  Not a proposed data vocabulary.
 
 **Taxonomic name usage (TNU**): The usage, i.e. pattern of use, of a taxonomic name according to a particular source; the way the source seems to be using it (as opposed to just mentioning it).  This pattern will imply something about how this source 'believes' the taxonomic name should, or shouldn't, be applied to any given organism.
 
-**Extension (of a TNU)**: This is the semiotic relationship between a TNU and a taxonomic group. A taxonomic group G is the extension of the TNU of name N in source S if an organism being in G means that N, as understood according to S, applies to that organism. To the extent the source is vague, incomplete, or unverifiable it will be difficult to know what its extension is supposed to be; that implies semantic risk but does not mean it is always a lost cause to talk about the TNU or the group. When the source is unclear, judging membership in an extension may be a matter of how someone interprets the source, or might depend on the current state of scientific knowledge, but it should never be a matter of opinion or revision.
+**Applies:** a TNU applies to an organism if a competent biologist, on reading and understanding the TNU's source, would say that the source would imply that the 
+organism can or should be determined to belong to the entity (maybe a group, taxon, or circumscription but let's not stick our necks out) associated with the name. When the source is unclear, judging whether a TNU applies may be a matter of how someone interprets the source, or might depend on the current state of scientific knowledge, but it should never be a matter of opinion or revision (we cannot go back and change the source).
+
+**Extension (of a TNU)**: This is the semiotic relationship between a TNU and a taxonomic group. A taxonomic group G is the extension of the TNU if it is all the organisms that the TNU applies to (see above). To the extent the source is vague, incomplete, or unverifiable it will be difficult to know what its extension is supposed to be; that implies semantic risk but does not mean it is always a lost cause to talk about the TNU or the group. 
+
+I'd like to take a liberty and allow a taxonomic group's extension (membership) change over time, as the group evolves, colonizes, goes extinct, and so on. This extends the philosophical sense of 'extension'. However, an organism never leaves a taxonomic group while it is alive. _This desire may be at odds with what I say about 'living or dead'; think about this_
 
 **Taxon**: We are not using this term because it has been applied [inconsistently and confusingly](https://doi.org/10.2307/1217460) in the past, sometimes meaning something similar to “name” and sometimes meaning something similar to “taxonomic group”.
 
