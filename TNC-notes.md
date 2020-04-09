@@ -8,7 +8,7 @@ Work in progress - I still need to review meeting minutes
 
 [TCN github repository](https://github.com/tdwg/tnc)
 
-[Charter](https://github.com/tdwg/tnc/blob/master/charter.md) - whether draft or approved, I don't know
+[Charter](https://github.com/tdwg/tnc/blob/master/charter.md) - whether draft or approved, I don't know, but I assume not approved since there is an open issue to revise the charter
 
 An interest group of this name was [mentioned in 2015](https://github.com/tdwg/infrastructure/issues/8#issuecomment-124527801) with Rich Pyle as convener.  Does that mean the group already has a charter and annual reports?  Or did the group close and then reopen (in which case it needs a charter)?
 
@@ -17,6 +17,8 @@ An interest group of this name was [mentioned in 2015](https://github.com/tdwg/i
 [Issue 1 = Taxon, Taxon Concept and Taxon Name Usage: definitions and relationships](https://github.com/tdwg/tnc/issues/1) opened Aug 2018 closed Oct 2018
 
 [Issue 48 = very long thread that I trolled](https://github.com/tdwg/tnc/issues/48)
+
+As of 9 April 2020 there are [22 open issues](https://github.com/tdwg/tnc/issues)
 
 [Meeting notes](https://github.com/tdwg/tnc/wiki) starting November 2018
 
