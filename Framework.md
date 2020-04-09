@@ -6,7 +6,7 @@ or terminology or ontology.  Not a proposed data vocabulary.
 
 **Scientific name**: A name formulated according to some consensus system of nomenclature (such as an ICZN code), or in a good faith attempt to follow some such system. It may have parts, a rank, an author, and/or a place and date of publication.  In the biodiversity context, by tradition, only taxonomic names are considered 'scientific names'. Example: 'Eutetrapha ocelota (Bates, 1873)' TBD: see what the Darwin Core spec says about this term.
 
-**Source**: A public textual source of information, ideally a published article, monograph, book, or an archived database.
+**Source**: A public textual source of information, ideally a published article, monograph, book, or an archived database.  - sometimes 'resource', which term is better?
 
 **Organism**: As used here, an individual biological organism or specimen, living or dead, past, present or future, whether captured or not, and whether observed or not. TBD: compare with any current vocabularies that use this word?
 
@@ -25,6 +25,10 @@ Taxon concept: We are not using this term, which has been applied inconsistently
 
 If there is a way to refer to (cite) the source, then we can specify a TNU using a name and a reference (to the source).  Typically in a table for data exchange we would have local identifiers for TNUs, and a TNU table giving the name, the source reference, and any other information of interest for purposes of the data set.
 
+As far as I can tell a local identifier for a TNU is the same kind of thing as would go in a `taxonID` (or `http://rs.tdwg.org/dwc/terms/taxonID` column in a table that has Darwin Core headings.
+
 The information in the TNU table could include biological information about the extension, with the proviso that the biological information is understood as being about the extension and not about the TNU or its metadata. In a formal univocal context such as RDF or OWL, separate identifiers (URIs or blank nodes) would have to be used to distinguish the two.
 
 The same goes for other tables in the data set. E.g. a table giving RCC-5 relationships could use local TNU identifiers (keys to the TNU table) to indicate the extensions, with the understanding that the RCC-5 relationship holds between the extensions, not between the TNUs.  If this were attempted as a 'triple' in RDF we would need a property between TNUs defined as a chain of has-TNU o rcc5 o has-extension.
+
+Sometimes the source for a TNU is unrecorded, and sometimes the source is the data set itself (it contains adequate information to specify an extension, or so we hope the author believes).  In this case - well we could maybe interpret a null entry, or the absence of a reference column, as saying that the TNU we mean is one with the given name and the current source as its source.
