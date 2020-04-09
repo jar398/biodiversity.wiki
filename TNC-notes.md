@@ -10,7 +10,7 @@ Work in progress - I still need to review meeting minutes
 
 [Charter](https://github.com/tdwg/tnc/blob/master/charter.md) - whether draft or approved, I don't know
 
-An interest group of this name was [mentioned in 2015](https://github.com/tdwg/infrastructure/issues/8#issuecomment-124527801) with Rich Pyle as convener.  Does that mean the group already has a charter and annual reports?
+An interest group of this name was [mentioned in 2015](https://github.com/tdwg/infrastructure/issues/8#issuecomment-124527801) with Rich Pyle as convener.  Does that mean the group already has a charter and annual reports?  Or did the group close and then reopen (in which case it needs a charter)?
 
 ## Technical discussion
 
