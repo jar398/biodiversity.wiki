@@ -4,9 +4,9 @@ Taxon names and concepts interest group - what is it?  What has it done / decide
 
 [TDWG process](https://www.tdwg.org/about/process/) - says 1. EC has to approve charter, 2. IG has to submit annual reports to EC, 3. IG has to create task forces to create 'products'
 
-Dimitris Koureas is convener of identifiers task group, Aug 2018; I did not express interest (or did I?); I think this is about the GUID applicability statement.
+Dimitris Koureas is convener of identifiers task group, Aug 2018; I did not express interest (or did I?) at the time; I think this is about the GUID applicability statement, which I complained about numerous times.
 
-JAR joined TDWG TAG in Oct 2017
+JAR joined TDWG TAG in Oct 2017.
 
 ## Interest group process
 
