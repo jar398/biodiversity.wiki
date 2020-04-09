@@ -10,6 +10,8 @@ Work in progress - I still need to review meeting minutes
 
 [Charter](https://github.com/tdwg/tnc/blob/master/charter.md) - whether draft or approved, I don't know, but I assume not approved since there is an open issue to revise the charter
 
+Some current work seems to have to producing a document of some kind?  But I haven't yet found out what kind, and no task group has been convened AFAICT, as would be required by the TDWG process.  But of course only IGs can convene task groups, and maybe this isn't an IG yet because the charter isn't approved and/or annual reports haven't been filed ???
+
 An interest group of this name was [mentioned in 2015](https://github.com/tdwg/infrastructure/issues/8#issuecomment-124527801) with Rich Pyle as convener.  Does that mean the group already has a charter and annual reports?  Or did the group close and then reopen (in which case it needs a charter)?
 
 ## Technical discussion
