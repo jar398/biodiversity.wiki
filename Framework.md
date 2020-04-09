@@ -21,3 +21,10 @@ or terminology or ontology.  Not a proposed data vocabulary.
 **Taxon**: We are not using this term because it has been applied inconsistently and confusingly in the past, sometimes meaning something similar to “name” and sometimes meaning something similar to “taxonomic group”.
 Taxon concept: We are not using this term, which has been applied inconsistently.  In the TCS user guide, it is defined as “a name plus a description of a taxon”, making it similar to “taxonomic name usage”. Other sources, however, use it similarly to what we call “taxonomic group”.
 
+## Discussion
+
+If there is a way to refer to (cite) the source, then we can specify a TNU using a name and a reference (to the source).  Typically in a table for data exchange we would have local identifiers for TNUs, and a TNU table giving the name, the source reference, and any other information of interest for purposes of the data set.
+
+The information in the TNU table could include biological information about the extension, with the proviso that the biological information is understood as being about the extension and not about the TNU or its metadata. In a formal univocal context such as RDF or OWL, separate identifiers (URIs or blank nodes) would have to be used to distinguish the two.
+
+The same goes for other tables in the data set. E.g. a table giving RCC-5 relationships could use local TNU identifiers (keys to the TNU table) to indicate the extensions, with the understanding that the RCC-5 relationship holds between the extensions, not between the TNUs.  If this were attempted as a 'triple' in RDF we would need a property between TNUs defined as a chain of has-TNU o rcc5 o has-extension.
