@@ -18,7 +18,7 @@ or terminology or ontology.  Not a proposed data vocabulary.
 
 **Taxon**: We are not using this term because it has been applied inconsistently and confusingly in the past, sometimes meaning something similar to “name” and sometimes meaning something similar to “taxonomic group”.
 
-**Taxon concept**: We are not using this term, which has been applied inconsistently.  In the TCS user guide, it is defined as “a name plus a description of a taxon”, making it similar to “taxonomic name usage”. Elsewhere, however, it's used similarly to what we call “taxonomic group”.
+**Taxon concept**: We are not using this term, which has been applied inconsistently.  In the [TCS User Guide](https://github.com/tdwg/tcs/blob/master/TCS101), it is defined as “a name plus a description of a taxon”, making it similar to a description of a “taxonomic name usage”. Elsewhere, however, it's used similarly to what we call “taxonomic group”.  The word "concept" is also [out of place](http://ontology.buffalo.edu/bfo/BeyondConcepts.pdf) in a discipline concerned with biodiversity and its literature, not the human mind.
 
 ## Discussion
 
