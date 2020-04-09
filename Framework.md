@@ -27,7 +27,7 @@ I'd like to take a liberty and allow a taxonomic group's extension (membership) 
 
 **Circumscription**: This is used variously to mean an act of designating a boundary or distinction, a written record describing such an act, or an entity that has been circumscribed (in this case, a group or extension).  Because of the confusion I'm avoiding the term.
 
-_The thing everyone gets hung up on is whether the entity exists before it is described / circumscribed.  This is like asking whether a large random number exists before it is generated.  I would say, maybe it does and maybe it doesn't. If the only (interesting, coherent, inherent, distinguishing) property of the thing is that it is what is circumscribed, then maybe it didn't exist.  But if it had such properties before the circumscription, then it did.  This is the central unanswered question of ontology._
+_The thing everyone gets hung up on is whether the extension exists before it is described / circumscribed.  This is like asking whether a large random number exists before it is generated.  I would say, maybe it does and maybe it doesn't. If the only (interesting, coherent, inherent, distinguishing) property of the thing is that it is what is circumscribed, then maybe it didn't exist.  But if it had such properties before the circumscription, then it did.  This is the central question of ontology, and IMO it is so far unanswered._
 
 **Taxon**: We are not using this term because it has been applied [inconsistently and confusingly](https://doi.org/10.2307/1217460) in the past, sometimes meaning something similar to “name” and sometimes meaning something similar to “taxonomic group”.
 
