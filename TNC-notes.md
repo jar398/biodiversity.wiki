@@ -36,4 +36,4 @@ JAR joined TDWG TAG in Oct 2017.
 
 ## Uninformed speculation
 
-It looks like this should be very simple. TNU is a straightforward idea and people are doing this already. TL;DR: add an 'according to' column to the TNU ('taxonID') table in the TNU ('taxon') table of each data set or Darwin Core archive, and populate it with references to sources / authorities, either via URL or via a local identifier pointing into a references list.
+It looks like this should be very simple. TNU is a straightforward idea and people are doing this already. TL;DR: add an 'according to' column to the TNU ('taxonID') table of each data set or Darwin Core archive (DwCA), and populate it with references to sources / authorities, either via URL or via a local identifier pointing into a references list.
