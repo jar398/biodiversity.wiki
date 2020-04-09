@@ -4,7 +4,7 @@ or terminology or ontology.  Not a proposed data vocabulary.
 
 **Scientific name**: A name formulated according to some consensus system of nomenclature (such as [the 4th edition of the ICZN code](https://www.iczn.org/the-code/the-international-code-of-zoological-nomenclature/the-code-online/)), or to a good faith attempt to follow some such system. It may have parts, a rank, an author, and/or a place and date of publication.  In the biodiversity context, by tradition, only taxonomic names are considered 'scientific names'. Example: 'Eutetrapha ocelota (Bates, 1873)' _TBD: see what the Darwin Core spec says about this term._
 
-**Source**: A textual source of information; most usefully we will be talking about a published article, monograph, book, or a publicly archived database. _ - sometimes 'resource', which term is better?_
+**Source**: A textual source of information; most usefully we will be talking about a published article, monograph, book, or a publicly archived database. _sometimes 'resource', which term is better?_
 
 **Organism**: As used here, an individual biological organism or specimen, living or dead, past, present or future, whether captured or not, and whether observed or not. _TBD: compare with any current vocabularies that use this word?_
 
