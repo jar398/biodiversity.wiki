@@ -1,5 +1,3 @@
-# Framework
-
 or terminology or ontology.  Not a proposed data vocabulary.
 
 **Name**: the ordinary language meaning of this word, generalized to include any kind of designating token or phrase.  Examples: 'George Washington', 'ocelot', 'Pan sp. WO2005014654'
