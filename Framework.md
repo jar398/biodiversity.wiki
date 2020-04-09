@@ -35,7 +35,7 @@ It's worth reviewing past discussions that use the phrase 'taxon concept', e.g. 
 
 ## Discussion
 
-If there is a way to refer to (cite) the source, then we can specify a TNU using a taxonomic name and a reference (to the source).  Typically in a table for data exchange we would have local identifiers for TNUs, and a TNU table giving the name, the source reference, and any other information of interest for purposes of the data set.
+If there is a way to refer to (cite) the source, then we can specify a TNU using a taxonomic name and a reference (to the source).  Typically in a table for data exchange we would have local identifiers for TNUs, and a TNU table giving the name, the source reference, and any other information of interest about the TNU for purposes of the data set.
 
 As far as I can tell a local identifier for a TNU is the same kind of thing as would go in a `taxonID` (or `http://rs.tdwg.org/dwc/terms/taxonID` column in a table that has Darwin Core headings.
 
