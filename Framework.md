@@ -21,9 +21,13 @@ organism can or should be determined to belong to the entity (maybe a group, tax
 
 I'd like to take a liberty and allow a taxonomic group's extension (membership) change over time, as the group evolves, colonizes, goes extinct, and so on. This extends the philosophical sense of 'extension'. However, an organism never leaves a taxonomic group while it is alive. _This desire may be at odds with what I say about 'living or dead'; think about this_
 
+**Circumscription**: This is used variously to mean an act of circumscribing, a written record describing an act of circumscibring, or an entity that has been circumscribed (in this case, a group or extension).  Because of the confusion I'm avoiding the term.
+
 **Taxon**: We are not using this term because it has been applied [inconsistently and confusingly](https://doi.org/10.2307/1217460) in the past, sometimes meaning something similar to “name” and sometimes meaning something similar to “taxonomic group”.
 
 **Taxon concept**: We are not using this term, which has been applied inconsistently.  In the [TCS User Guide](https://github.com/tdwg/tcs/blob/master/TCS101), it is defined as “a name plus a description of a taxon”, making it similar to a description of a “taxonomic name usage”. Elsewhere, however, it's used similarly to what we call “taxonomic group”.  The word "concept" is also [out of place](http://ontology.buffalo.edu/bfo/BeyondConcepts.pdf) in a discipline concerned with biodiversity and its literature, not the human mind.
+
+It's worth reviewing past discussions that use the phrase 'taxon concept', e.g. [here](https://www.idigbio.org/wiki/index.php/Taxon_concept_discussion)
 
 ## Discussion
 
