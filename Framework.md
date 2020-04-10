@@ -46,3 +46,5 @@ The same goes for other tables in the data set. E.g. a table giving RCC-5 relati
 Sometimes the source for a TNU is unrecorded, and sometimes the source is the data set itself (it contains adequate information to specify a taxonomic group, or so we hope the author believes).  In this case - well we could maybe interpret a null entry, or the absence of a reference column, as saying that the TNU we mean is one with the given name and the current source as its source.
 
 Don't confuse a TNU with a name (identifier, designator) for it; it would be easy to have two distinct identifiers or designators for the same TNU, e.g. by failing to notice that two spellings are of the same taxonomic name (maybe a misspelling or abbreviation in the source), or by failing to realize that two source references (e.g. two DOIs or author / year combinations) refer to the same source.
+
+To give it some justice, the TNC group is interested in accomplishing more than just giving a standard way to add citations to TNU lists.  That just happens to be the aspect of its work I wanted to focus on here.
