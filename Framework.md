@@ -1,8 +1,10 @@
 Rhetorical framework or terminology or ontology.  Not a proposed data vocabulary.
 
-The responsibility for taxonomic nomenclature's train wreck - where an expert can come across a well-known, widely used, and expert-blessed designator like '_Branta canadensis_ (Linnaeus, 1758)' and have almost no idea what's intended - can be described either as a failure of the nomenclatural system (the rules _require_ people to use names inconsistently - they don't just allow it) or of its foolish users (people are using names without citing their source).  The nomenclatural system is a lost cause because the literature is already polluted with bad practice, so the TNC ('taxonomic names and concepts') group's proposal is to create a new machine-readable notational convention that simply pairs traditional nomenclature with a citation.  That doesn't sound too hard, right?
+The responsibility for taxonomic nomenclature's train wreck - where an expert can come across a well-known, widely used, and expert-blessed designator like '_Branta canadensis_ (Linnaeus, 1758)' and have almost no idea what's intended - can be described either as a failure of the nomenclatural system (the rules _require_ people to use names inconsistently - they don't just allow it) or of its foolish users (people are using names without citing their source - what audacity).  The nomenclatural system is a lost cause because the literature is already polluted with bad practice, so the TNC ('taxonomic names and concepts') group's proposal is to create a new machine-readable notational convention that simply pairs traditional nomenclature with a citation.  That doesn't sound too hard, right?
 
 There is a second train wreck, which is the inability of the people who have noticed this problem to agree on how to even talk about it.  One reason for this is pervasive, persistent, unconscious [use/mention confusion](https://en.wikipedia.org/wiki/Haddocks%27_Eyes).  Machine reasoners of all sorts have great difficulty with use/mention and other kinds of metonymy, so if we want to create and use such tools we have to simply stop getting confused in this way.  New vocabulary might help, I don't know.  Activism might help but I've found most people don't want to learn anything new (such as model theory) or pick up anyone else's (i.e. my) technical suggestions.
+
+Some people who write names 'nude' without a reference to disambiguate them would say they can't be bothered. But most people are probably on a spectrum where if the infrastructure made it easy enough, and if there were benefits to doing so, they might add some kind of reference. The point then is to make it easy to do so. Proposing some standard notation is a good start, but the notation won't take off unless it has a sound logical foundation and is explained clearly.
 
 **Source**: A textual source of information; most usefully we will be talking about a published article, monograph, book, or publicly archived database. The important thing is that it can't change; e.g. if a database is involved, something is a source (in the present sense) only if it is a snapshot reflecting the state of the database at a particular time.  _sometimes 'resource', which term is better?_
 
@@ -21,7 +23,7 @@ organism can or should be determined to belong to the entity (maybe a group, tax
 
 **Extension (of a TNU)**: This is the semiotic relationship between a TNU and a taxonomic group. A taxonomic group G is the extension of the TNU if it is all the organisms that the TNU applies to (see above). To the extent the source is vague, incomplete, or unverifiable it will be difficult to know what its extension is supposed to be; that implies semantic risk but does not mean it is always a lost cause to talk about the TNU or the group. 
 
-I'd like to take a liberty and allow a taxonomic group's extension (membership) change over time, as the group naturally evolves, colonizes, goes extinct, and so on. This extends the philosophical sense of 'extension'. However, an organism never leaves a taxonomic group while it is alive. _This desire may be at odds with what I say about 'living or dead'; think about this_
+I'd like to take a liberty and allow a taxonomic group's extension (membership) change over time, as the group naturally evolves, colonizes, goes extinct, and so on. This extends the philosophical sense of 'extension'. Note that it is axiomatic that an organism never enters or leaves a taxonomic group while it is alive. _This desire may be at odds with what I say about 'living or dead'; think about this_
 
 **Circumscription**: This is used variously to mean an act of designating a boundary or distinction, a written record describing such an act, or an entity that has been circumscribed (in this case, a taxonomic group).  Because of the confusion I'm avoiding the term.
 
@@ -29,7 +31,7 @@ _One thing everyone gets hung up on is whether the group exists before it is des
 
 **Taxon**: We are not using this term because it has been applied [inconsistently and confusingly](https://doi.org/10.2307/1217460) in the past, sometimes meaning something similar to “taxonomic name” and sometimes meaning something similar to “taxonomic group”. In practice taxonomists talk about taxa as if they are social objects governed by speech acts: a taxon can be renamed (unlike ordinary names), or one taxon can be moved into another taxon from outside of it (unlike groups), or it can be split up and "not exist any more".
 
-**Taxon concept**: We are not using this term, which has been applied inconsistently.  In the [TCS User Guide](https://github.com/tdwg/tcs/blob/master/TCS101), it is defined as “a name plus a description of a taxon”, making it similar to a description of a “taxonomic name usage”. Elsewhere, however, it's used similarly to what we call “taxonomic group”.  The word "concept" is also [out of place](http://ontology.buffalo.edu/bfo/BeyondConcepts.pdf) in a discipline concerned with biodiversity and its literature, not the human mind.
+**Taxon concept**: We are not using this term, which has been applied inconsistently.  In the [TCS User Guide](https://github.com/tdwg/tcs/blob/master/TCS101), it is defined as “a name plus a description of a taxon”, making it very similar to a designator for a “taxonomic name usage”. Elsewhere, however, it's used similarly to what we call “taxonomic group” (e.g. see [here](https://openbkms.blogspot.com/2016/08/)).  Another issue is that the word "concept" is also [out of place](http://ontology.buffalo.edu/bfo/BeyondConcepts.pdf) in a discipline concerned with biodiversity and its literature, not the human mind.
 
 It's worth reviewing past discussions that use the phrase 'taxon concept', e.g. [here](https://www.idigbio.org/wiki/index.php/Taxon_concept_discussion)
 
@@ -37,7 +39,7 @@ It's worth reviewing past discussions that use the phrase 'taxon concept', e.g. 
 
 If there is a way to refer to (cite) the source, then we can specify a TNU using a taxonomic name and a reference (to the source).  Typically in a table for data exchange we would have local identifiers for TNUs, and a TNU table giving the name, the source reference, and any other information of interest about the TNU for purposes of the data set.
 
-As far as I can tell a local identifier for a TNU is the same kind of thing as would go in a `taxonID` (or `http://rs.tdwg.org/dwc/terms/taxonID` column in a table that has Darwin Core headings.
+As far as I can tell a local identifier for a TNU is the same kind of thing as would go in a `taxonID` (or `http://rs.tdwg.org/dwc/terms/taxonID` column in a table that uses Darwin Core headings.
 
 The information in the TNU table could include biological information about the TNU's extension, with the proviso that the biological information is understood as being about the taxonomic group and not about the TNU or its metadata. In a formal univocal context such as RDF or OWL, separate identifiers (URIs or blank nodes) would have to be used to distinguish the two.
 
@@ -47,4 +49,6 @@ Sometimes the source for a TNU is unrecorded, and sometimes the source is the da
 
 Don't confuse a TNU with a name (identifier, designator) for it; it would be easy to have two distinct identifiers or designators for the same TNU, e.g. by failing to notice that two spellings are of the same taxonomic name (maybe a misspelling or abbreviation in the source), or by failing to realize that two source references (e.g. two DOIs or author / year combinations) refer to the same source.
 
-To give it some justice, the TNC group is interested in accomplishing more than just giving a standard way to add citations to TNU lists.  That just happens to be the aspect of its work I wanted to focus on here.
+To do it some justice, the TNC group is interested in accomplishing more than just giving a standard way to add citations to TNU lists.  That just happens to be the aspect of its work I wanted to focus on here.
+
+[[TNC notes]]
