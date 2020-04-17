@@ -1,3 +1,11 @@
+## TL;DR
+
+CSV + JSON + ZIP
+
+## Introduction
+
+I work in many different programming languages and with people of varying background and experience.  Collaboration depends on one person's program writing information in a form that can be used by someone else's program.  So, there must
+
 ## Handed down
 
 If you have to work with someone else's program and can't influence their choice of file format, then obviously you have to read and/or write their format(s).
