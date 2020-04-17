@@ -1,3 +1,7 @@
+4/17 I think I will throw this away and start over.
+Refer more seriously to 'previous work' (V Senderov, N Franz).
+Try an approach better grounded in what people actually do (e.g. they write letters on insect pin labels).
+
 Rhetorical framework or terminology or ontology.  Not a proposed data vocabulary.
 
 The responsibility for taxonomic nomenclature's train wreck - where an expert can come across a well-known, widely used, and expert-blessed designator like '_Branta canadensis_ (Linnaeus, 1758)' and have almost no idea what's intended - can be described either as a failure of the nomenclatural system (the rules _require_ people to use names inconsistently - they don't just allow it) or of its foolish users (people are using names without citing their source - what audacity).  The nomenclatural system is a lost cause because the literature is already polluted with unfortunate practice, so the TNC ('taxonomic names and concepts') group's proposal is to create a new machine-readable notational convention that simply pairs traditional nomenclature with a citation, to distinguish which of the various meanings is meant in that case.  That doesn't sound too hard, right?
