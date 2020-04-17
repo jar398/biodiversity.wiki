@@ -8,6 +8,8 @@ I work in many different programming languages and with people of varying backgr
 
 I think a format mostly wants to be "fun".  It should be easy to use in throw-away hacky scripts in any common language: unix shell, python, lisp, etc.  The goal is to encourage play, doing fun little projects with information without having to worry about "engineering" or lots of startup overhead.  That is how I'm judging various formats below.
 
+The scope of this discussion is mainly 'data', not 'program'.
+
 ## Handed down
 
 If you have to work with someone else's program and can't influence their choice of file format, then obviously you have to read and/or write their format(s).
@@ -38,7 +40,9 @@ I've just learned about this one and it seems to have some nice features, such a
 
 ## S-expression
 
-Easier to read than JSON.  Harder to write a parser.  Standardization is an issue - different Lisp dialects have different flavors of S-expression.
+S-expression is the ideal content neutral format, and is older than any of the others mentioned here.  It should have taken over the world, but the world was not cooperative and it didn't.  Unlike any other format listed here, it is suitable as a notation for writing programs (part of what I mean by "content neutral").
+
+Easier to read than JSON.  Somewhat harder to write a parser, depending on the dialect.  Standardization is an issue - different Lisp dialects have different flavors of S-expression.  You could choose a common denominator, whatever is common between, say, Scheme and Common Lisp.
 
 ## Turtle and N-triples
 
