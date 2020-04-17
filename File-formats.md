@@ -1,0 +1,47 @@
+## Handed down
+
+If you have to work with someone else's program and can't influence their choice of file format, then obviously you have to read and/or write their format(s).
+
+Sometimes it might make sense to use such formats internally to a project, but only if it's a good format, can be supported in all your system components, and is general enough for internal use.
+
+## CSV
+
+For information that can naturally be presented as tabular, CSV has a lot of advantages.
+
+It is directly supported by many important tools, notably Libre Office, Excel, Python, and Ruby.  (I bet R, Julia, Clojure, etc. as well.)  I love the fact that I can load CSV files into any spreadsheet program and play with it there.
+
+Unix `cut` and `join` work with CSV if there are no quoted fields.
+
+It is pretty easy to write new parsers and generators for CSV, although handling double quotes is slightly painful.  E.g. I wrote a CSV parser for Java once.
+
+## JSON
+
+This is good for non-tabular information.  It is simple and ubiquitous, with easy to use libraries built in to many programming languages.  It is fun to use, and ideal for quick hacks.
+
+JSON used to have the merit of being a Javascript subset by I understand this is no longer strictly the case?  But it's pretty close.
+
+Writing a parser is not very difficult, although trickier than writing one for CSV.
+
+## YML
+
+I've just learned about this one and it seems to have some nice features, such as being less cluttered with punctuation than JSON; so it can be much easier to read.  It is popular so I expect there are lots of libraries for it, but I don't know.
+
+## S-expression
+
+Easier to read than JSON.  Harder to write a parser.  Standardization is an issue - different Lisp dialects have different flavors of S-expression.
+
+## XML
+
+XML was designed for the purpose of conveying marked-up text.  It is possible to use it for other kinds of information, but the fit is never good.  I have never understood why it became so popular for non-text purposes - probably there was just a vacuum of consensus, as JSON hadn't come along yet.
+
+My main beef with XML, besides its complexity, is that you always have to decide whether a data part-whole relationship is going to be expressed as a property (`<foo a="z"\>`) or as a subelement (`<foo><a>z</a></foo>`).  Often it's a tossup, and often you make the choice one way only to decide later that you should have made it the other way.
+
+## Bundles (zip / tgz)
+
+There is no reason to stick to a single format.  In situations where a single file is needed, sets of files can be bundled into a ZIP file (`.zip`) or tarball (`.tgz`).  Tools for bundling and unbundling either format are widely distributed.
+
+There are software libraries for manipulating zip files, with API calls that pull out or store single files.  That seems useful.  Tarballs may be harder to manipulate although it's always possible to call out to the shell to take them apart.
+
+I find the ZIP command line program to be really clunky - this reflects its ancient origins outside of the Unix world. The arguments and flags and in fact its whole world view are totally unlike any other Unix program or any other program for that matter.  `tar` makes a lot more sense to me, and is more predictable because it's possible to understand its model of the world.
+
+Nevertheless, most people outside software development and computer science seem to know about ZIP but not about `tar`.  For this reason alone I generally gravitate towards ZIP.
