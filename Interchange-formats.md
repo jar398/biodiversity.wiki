@@ -76,4 +76,4 @@ A good application of bundling is the "Darwin Core Archive" format (DwCA), which
 
 I wanted to note the existence of the "CSVW" standard, which gives a way to provide metadata about CSV files.  I don't know much about tools to support this, but the idea is so simple that you don't really need tools beyond a JSON library.  Its purpose is to permit interpreting a CSV as RDF, but it is so straightforward that you don't need to know anything about RDF to get some value out of it.
 
-It's very similar in flavor to DwCA manifests (DwCA predated CSVW and was created in a different community).
+It's very similar in flavor to DwCA manifests (DwCA predated CSVW and the two were created in different communities).
