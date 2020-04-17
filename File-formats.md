@@ -45,3 +45,7 @@ There are software libraries for manipulating zip files, with API calls that pul
 I find the ZIP command line program to be really clunky - this reflects its ancient origins outside of the Unix world. The arguments and flags and in fact its whole world view are totally unlike any other Unix program or any other program for that matter.  `tar` makes a lot more sense to me, and is more predictable because it's possible to understand its model of the world.
 
 Nevertheless, most people outside software development and computer science seem to know about ZIP but not about `tar`.  For this reason alone I generally gravitate towards ZIP.
+
+In my opinion a bundle should always contain a file list, or 'manifest', of some kind.  Presence of a standard manifest is the difference between "JAR" format (Java Archive) and raw ZIP.  But you don't need to use JAR; you can write your own manifest in one of the above formats.
+
+A good application of bundling is the "Darwin Core Archive" format (DwCA), which packages multiple CSV or TSV files (maybe other kinds too?).  The manifest of a DwCA is a file `meta.xml` written in XML that gives metadata about each file, including metadata about each column (the kind of relationship or property expressed by the column).
