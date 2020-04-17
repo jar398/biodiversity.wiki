@@ -4,7 +4,9 @@ CSV + JSON + ZIP
 
 ## Introduction
 
-I work in many different programming languages and with people of varying background and experience.  Collaboration depends on one person's program writing information in a form that can be used by someone else's program.  So, there must
+I work in many different programming languages and with people of varying background and experience.  Collaboration depends on one person's program writing information in a form that can be used by someone else's program.  So, there must be agreement on the format to be used in each communication scenario.
+
+I think a format mostly wants to be "fun".  It should be easy to use in throw-away hacky scripts in any common language: unix shell, python, lisp, etc.  The goal is to encourage play, doing fun little projects with information without having to worry about "engineering" or lots of startup overhead.  That is how I'm judging various formats below.
 
 ## Handed down
 
@@ -37,6 +39,18 @@ I've just learned about this one and it seems to have some nice features, such a
 ## S-expression
 
 Easier to read than JSON.  Harder to write a parser.  Standardization is an issue - different Lisp dialects have different flavors of S-expression.
+
+## Turtle and N-triples
+
+I like Turtle and other forms of RDF because they have a clear sentential reading: some phrases are sentences ("triples") while others are referential (terms). RDF of course has a nice theory behind it, and there is a lot stuff published in it.
+
+There are some tools that manipulate Turtle but I don't really know what its cultural penetration is. So I shouldn't say much about it.
+
+Turtle is complicated to parse, so if you don't have a parser library ready, it might not be a good choice.
+
+Libraries for manipulating RDF are going to be very complicated and will likely scare away many people.
+
+N-triples is very easy to parse, but difficult for a person to read, rather "fat" (low information density), and very well known.
 
 ## XML
 
