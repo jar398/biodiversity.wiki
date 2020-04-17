@@ -71,3 +71,9 @@ Nevertheless, most people outside software development and computer science seem
 In my opinion a bundle should always contain a file list, or 'manifest', of some kind.  Presence of a standard manifest is the difference between "JAR" format (Java Archive) and raw ZIP.  But you don't need to use JAR; you can write your own manifest in one of the above formats.
 
 A good application of bundling is the "Darwin Core Archive" format (DwCA), which packages multiple CSV or TSV files (maybe other kinds too?).  The manifest of a DwCA is a file `meta.xml` written in XML that gives metadata about each file, including metadata about each column (the kind of relationship or property expressed by the column).
+
+# CSVW
+
+I wanted to note the existence of the "CSVW" standard, which gives a way to provide metadata about CSV files.  I don't know much about tools to support this, but the idea is so simple that you don't really need tools beyond a JSON library.  Its purpose is to permit interpreting a CSV as RDF, but it is so straightforward that you don't need to know anything about RDF to get some value out of it.
+
+It's very similar in flavor to DwCA manifests (DwCA predated CSVW and was created in a different community).
