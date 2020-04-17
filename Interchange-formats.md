@@ -26,6 +26,10 @@ Unix `cut` and `join` work with CSV if there are no quoted fields.
 
 It is pretty easy to write new parsers and generators for CSV, although handling double quotes is slightly painful.  E.g. I wrote a CSV parser for Java once.
 
+## TSV
+
+TSV (tab-separated values) doesn't have CVS' quoting problem when a field contains a comma, and sometimes it's easier for a human to read.  However: (1) I find that the computer-naive don't have any concept of what a tab character is, and cannot be taught that it is different from a bunch of spaces; so TSV can be very confusing for them. (2) My experiences is that overall, more tools understand (and generate) CSV than TSV.
+
 ## JSON
 
 This is good for non-tabular information.  It is simple and ubiquitous, with easy to use libraries built in to many programming languages.  It is fun to use, and ideal for quick hacks.
