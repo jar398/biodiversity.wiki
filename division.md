@@ -20,7 +20,7 @@ I'm not saying what a division really is, but I'm claiming that this doesn't mat
 
 * We have here something closely related to 'taxon concept', although it has never been clear to me what a 'taxon concept' is.  I don't see any way in which any interpretation of the above can be seen as a kind of concept.
 
-* 'Taxonomic concept' improves on 'taxon' by sidestepping the question of what 'taxon' means.
+* 'Taxonomic concept' improves on 'taxon concept' by sidestepping the question of what 'taxon' means.
 
 * 'Taxonomic group' might be a bit more specific but doesn't really make it any clearer. (At least it emphasizes the group-ness over the name-ness of a taxon.) 
 
