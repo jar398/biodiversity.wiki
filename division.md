@@ -12,15 +12,16 @@ I'm not saying what a division really is, but I'm hoping that this doesn't matte
 
 * I like the word 'taxon' quite a bit because it is short, cute, and, to me, clear: something that is the main subject matter of taxonomy; something that gets classified in regard to other taxa, as being contained in, containing, excluded from, overlapping, etc.
 
-* I wanted to call this an 'extension', but this neglects the operational aspect (that someone can apply a rule), and fails to emphasize that exclusion is important as inclusion.
+* 'Taxonomic group' might be a bit more specific but doesn't really make it any clearer. (At least it emphasizes the group-ness over the name-ness of a taxon.) 
 
-* Then I wanted to call it a 'split' because that treats inclusion and exclusion equally.  Also out of respect to Mark Holder who introduced me to that word.
+* I them 'extensions' for a while, but this neglects the operational aspect (that someone can apply a rule), and fails to emphasize that exclusion is important as inclusion.
+
+* We have here something closely related to 'taxon concept', although it has never been clear to me what a 'taxon concept' is.  I don't see any way in which any interpretation of the above can be seen as a kind of concept.
 
 * 'Separation' if you're into topology; for most people this will evoke divorce.
 
 * 'Classifier' (as in machine learning) is sort of by being operational, but suggests the taxonomist more than it does the taxon.
 
-* We have here something closely related to 'taxon concept', although it has never been clear to me what a 'taxon concept' is.
+* I tried 'split' because that treats inclusion and exclusion equally.  Also out of respect to Mark Holder who introduced me to that word.  But it doesn't feel correctly evocative.
 
-* 'Taxonomic group' might be a bit more specific but doesn't really make it any clearer.  This definition isn't even specific to biological taxonomy.
-
+* I tried 'group' for a while and it works fairly well, but again fails to establish the symmetry between in the group and out of it.
