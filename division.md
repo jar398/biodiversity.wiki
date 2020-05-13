@@ -1,4 +1,4 @@
-A 'division' in the special sense used here has - or is isoontic with - a rule that a competent practitioner can apply when observing or examining an individual specimen/organism.  The outcome of applying the rule is one of the following:
+A 'division' in the special sense used here has - or is isoontic with - a rule that a competent practitioner can apply when observing or examining an individual specimen/organism sampled from some domain.  The outcome of applying the rule is one of the following:
 - Say that the individual is 'in' the division.
 - Say that the individual is 'out' of the division.
 - Throw up their hands and say neither because
@@ -13,6 +13,8 @@ This assumes a rule is applied uniformly without accidents around details of the
 As for the identity of a rule, that is in whether what happens when it's applied, not in the way the rule is expressed.  A translation to a different language, for example, could lead to the same rule.  So this is not a bibliographic or documentary entity, although it could be related to one (via "is described by" or some other intensional relationship).
 
 I'm not saying what a division really is, but I'm claiming that this doesn't matter.  It is OK to equate it with something mathematical (a subset of some universe of individuals, or a predicate on such a universe), but it also works to model it operationally as above (a 'planned process' in the OBO/OBI sense?).
+
+The domain needs to specified to make such a rule actionable.  For my present application (taxonomy alignment, May 2020), the domain would be taxon records coming from two or more checklists or taxonomies, with the intent of a homomorphic mapping to a domain of actual specimens.
 
 ## Choice of term
 
