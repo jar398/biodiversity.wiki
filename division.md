@@ -28,6 +28,8 @@ I'm not saying what a division really is, but I'm claiming that this doesn't mat
 
 * 'Separation' if you're into topology; for most people this will evoke something else.  The topological notion is apt because it embraces the idea that there might be a boundary in between the inside and the outside.
 
+* 'Distinction' if you're into [G. Spencer Brown](https://en.wikipedia.org/wiki/Laws_of_Form#The_form_(Chapter_1)).
+
 * 'Classifier' (as in machine learning) is sort of by being operational, but suggests the taxonomist more than it does the taxon.
 
 * I tried 'split' because that treats inclusion and exclusion equally.  Also out of respect to Mark Holder who introduced me to that word.  But it doesn't feel correctly evocative.
