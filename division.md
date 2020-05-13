@@ -2,8 +2,8 @@ A 'division' in the special sense used here has - or is isoontic with - a rule t
 - Say that the individual is 'in' the division.
 - Say that the individual is 'out' of the division.
 - Throw up their hands and say neither because
-    - the rule is poorly written, or 
-    - the individual is defective in some way (a chimera, fake, etc.),
+    - the rule is unclear, vague, ambiguous, etc.,
+    - the individual is out of scope in some way (a chimera, hybrid, fake, etc.),
     - drawing a sharp distinction is just not feasible (the inside and outside are continuous and the specimen is too close to the boundary to be sure one way or the other).
 
 I'm not saying what a division really is, but I'm hoping that this doesn't matter.  It is OK to equate it with something mathematical (a subset of some universe of individuals, or a predicate on such a universe), but it also works to model it operationally as above (a 'planned process' in the OBO/OBI sense?).
