@@ -1,3 +1,3 @@
-Welcome to JAR's "taxon name and concepts" notes.
+Welcome to JAR's biodiversity and taxonomy related notes.
 
 Happy to take suggestions and criticisms.
