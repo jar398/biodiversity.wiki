@@ -20,7 +20,7 @@ I'm not saying what a division really is, but I'm claiming that this doesn't mat
 
 * We have here something closely related to 'taxon concept', although it has never been clear to me what a 'taxon concept' is.  I don't see any way in which any interpretation of the above can be seen as a kind of concept.
 
-* 'Separation' if you're into topology; for most people this will evoke divorce.
+* 'Separation' if you're into topology; for most people this will evoke something else.
 
 * 'Classifier' (as in machine learning) is sort of by being operational, but suggests the taxonomist more than it does the taxon.
 
