@@ -6,9 +6,9 @@ A 'division' in the special sense used here has - or is isoontic with - a rule t
     - the individual is out of scope in some way (a chimera, hybrid, fake, etc.),
     - drawing a sharp distinction is just not feasible (the inside and outside are continuous and the specimen is too close to the boundary to be sure one way or the other).
 
-This overlooks questions like what is or isn't a rule, or how you can determine the identity of a rule, how you can tell whether someone is applying a rule (or applying it correctly).  In the current state of the art, we don't see failures along these lines very often, so I think we can avoid such questions for now.
+This assumes a rule is applied uniformly without accidents around details of the practitioner, changes over time, and so  on.  It overlooks questions like what is or isn't a rule, how you can determine two rule application instances are of the same rule, how you can tell whether someone is applying a given rule (or applying it correctly), and so on.  In the current state of the art, we don't see failures along these lines very often, so I think we can avoid such questions for now.
 
-I'm not saying what a division really is, but I'm hoping that this doesn't matter.  It is OK to equate it with something mathematical (a subset of some universe of individuals, or a predicate on such a universe), but it also works to model it operationally as above (a 'planned process' in the OBO/OBI sense?).
+I'm not saying what a division really is, but I'm claiming that this doesn't matter.  It is OK to equate it with something mathematical (a subset of some universe of individuals, or a predicate on such a universe), but it also works to model it operationally as above (a 'planned process' in the OBO/OBI sense?).
 
 ## Choice of term
 
