@@ -6,6 +6,8 @@ A 'division' in the special sense used here has - or is isoontic with - a rule t
     - the individual is out of scope in some way (a chimera, hybrid, fake, etc.),
     - drawing a sharp distinction is just not feasible (the inside and outside are continuous and the specimen is too close to the boundary to be sure one way or the other).
 
+The key here is reproducibility: two practitioners, or one practitioner at different times, should be able to apply a rule and the outcome should be the same.
+
 This assumes a rule is applied uniformly without accidents around details of the practitioner, changes over time, and so  on.  It overlooks questions like what is or isn't a rule, how you can tell whether someone is applying a given rule (or applying it correctly), and so on.  In the current state of the art, we don't see failures along these lines very often, so I think we can avoid such questions for now.
 
 As for the identity of a rule, that is in whether what happens when it's applied, not in the way the rule is expressed.  A translation to a different language, for example, could lead to the same rule.  So this is not a bibliographic or documentary entity, although it could be related to one (via "is described by" or some other intensional relationship).
