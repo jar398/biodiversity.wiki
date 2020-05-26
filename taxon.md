@@ -1,3 +1,5 @@
+I tried out the word 'division' for a while and now I don't like it...
+
 A 'division' in the special sense used here has - or is isoontic with - a rule that a competent practitioner can apply when observing or examining an individual specimen/organism sampled from some domain.  The outcome of applying the rule is one of the following:
 - Say that the individual is 'in' the division.
 - Say that the individual is 'out' of the division.
